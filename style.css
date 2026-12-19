@@ -1,0 +1,806 @@
+body {
+    margin: 0px;
+    justify-content: center;
+    display: flex;
+    background-color: #ffffff;
+    font-family: "Inter", sans-serif;
+}
+h1, h2, h3 {
+    font-family: "Lora", serif;
+}
+#all {
+    width: 100%;
+    min-height: 1014px;
+    float: left;
+    background-color: #ffffff;
+}
+#one {
+    background-color: #005A32;
+    width: 100%;
+    height: 150px;
+    float: left;
+    border-bottom: 5px solid #FFCC00;
+    position: sticky;
+    top: 0px;
+    z-index: 1000;
+    animation: zmensit-listu linear both;
+    animation-timeline: scroll();
+    animation-range: 0px 100px;
+}
+#header {
+    width: 100%;
+    float: left;
+}
+#logo {
+    min-width: 1px;
+    min-height: 1px;
+    float: left;
+    margin-top: 22px;
+    margin-left: 34px;
+    animation: posunout-logo linear both;
+    animation-timeline: scroll();
+    animation-range: 0px 100px;
+}
+#logo img {
+    height: 95px;
+    width: auto;
+    display: block;
+    animation: zmensit-logo linear both;
+    animation-timeline: scroll();
+    animation-range: 0px 100px;
+}
+#menu {
+    min-width: 1px;
+    min-height: 1px;
+    float: left;
+}
+#menu ul {
+    list-style-type: none;
+    margin-left: 220px;
+    padding: 0;
+    overflow: hidden;
+    margin-top: 48px;
+    animation: posunout-menu linear both;
+    animation-timeline: scroll();
+    animation-range: 0px 100px;
+}
+#menu ul li {
+    float: left;
+}
+#menu ul li a {
+    display: block;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-family: "Inter", sans-serif;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 700;
+    transition: 0.5s;
+}
+#menu ul li a:hover,
+#menu ul li a.active {
+    color: #FFCC00;
+    border-bottom: 3px solid #FFCC00;
+}
+@keyframes zmensit-listu {
+    from { height: 150px; } 
+    to { height: 80px; }   
+}
+
+@keyframes posunout-logo {
+    from { margin-top: 22px; }
+    to { margin-top: 10px; }
+}
+
+@keyframes zmensit-logo {
+    from { height: 95px; }
+    to { height: 55px; }
+}
+
+@keyframes posunout-menu {
+    from { margin-top: 48px; }
+    to { margin-top: 16px; }
+}
+#two {
+    width: 100%;
+    min-height: 1px;
+    float: left;
+    background-color: #ffffff;
+}
+#content {
+    width: 84%;
+    min-height: 1px;
+    float: left;
+    margin-top: 60px;
+    margin-left: 8%;
+    margin-bottom: 80px;
+}
+#text {
+    width: 50%;
+    min-width: 1px;
+    min-height: 1px;
+    float: left;
+}
+#text h1 {
+    margin-top: 0px;
+    margin-bottom: 20px;
+    font-size: 32px;
+    color: #005A32;
+    border-bottom: 3px solid #FFCC00;
+    padding-bottom: 10px;
+}
+#text p {
+    font-size: 17px;
+    color: #333333;
+    margin-top: 0px;
+    margin-bottom: 16px;
+}
+#photo {
+    width: 44%;
+    min-width: 1px;
+    min-height: 1px;
+    float: left;
+    margin-left: 6%;
+}
+#photo img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 3px solid #005A32;
+}
+#footer {
+    width: 100%;
+    min-height: 1px;
+    float: left;
+    background-color: #005A32;
+    border-top: 5px solid #FFCC00;
+}
+#footerbox {
+    width: 84%;
+    min-height: 1px;
+    float: left;
+    margin-top: 40px;
+    margin-left: 8%;
+    margin-bottom: 30px;
+}
+#left {
+    width: 30%;
+    min-width: 1px;
+    min-height: 1px;
+    float: left;
+}
+#center {
+    width: 30%;
+    min-width: 1px;
+    min-height: 1px;
+    float: left;
+    margin-left: 5%;
+}
+#right {
+    width: 30%;
+    min-width: 1px;
+    min-height: 1px;
+    float: left;
+    margin-left: 5%;
+}
+#footerbox h3 {
+    color: #FFCC00;
+    margin-top: 0px;
+    margin-bottom: 12px;
+    font-size: 19px;
+}
+#footerbox p {
+    font-size: 15px;
+    color: #ffffff;
+    margin: 0px;
+}
+#footerbox a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: 0.5s;
+}
+#footerbox a:hover {
+    color: #FFCC00;
+}
+#center ul {
+    list-style-type: none;
+    padding: 0px;
+    margin: 0px;
+}
+#center ul li {
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+#bottom {
+    width: 100%;
+    min-height: 1px;
+    float: left;
+    background-color: #004224;
+    text-align: center;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+#bottom p {
+    margin: 0px;
+    font-size: 14px;
+    color: #ffffff;
+}
+#events {
+    width: 84%;
+    min-width: 1px;
+    min-height: 1px;
+    float: left;
+    margin-top: 60px;
+    margin-left: 8%;
+    margin-bottom: 80px;
+}
+#events h1 {
+    margin-top: 0px;
+    margin-bottom: 30px;
+    font-size: 32px;
+    color: #005A32;
+    border-bottom: 3px solid #FFCC00;
+    padding-bottom: 10px;
+}
+#eventsbox {
+    width: 48%;
+    min-width: 1px;
+    min-height: 1px;
+    float: left;
+    background-color: #F4F7F5;
+    border-left: 5px solid #005A32;
+    padding: 20px;
+}
+#eventsbox h2 {
+    margin-top: 0px;
+    margin-bottom: 15px;
+    font-size: 24px;
+    color: #005A32;
+}
+#eventsbox ul {
+    margin-top: 0px;
+    margin-bottom: 20px;
+    padding-left: 20px;
+}
+#eventsbox ul li {
+    font-size: 16px;
+    color: #333333;
+    margin-bottom: 8px;
+}
+#infobox {
+    width: 100%;
+    min-width: 1px;
+    min-height: 1px;
+    float: left;
+    border-top: 2px solid #FFCC00;
+    padding-top: 15px;
+}
+#infobox p {
+    font-size: 15px;
+    color: #333333;
+    margin-top: 0px;
+    margin-bottom: 8px;
+}
+#eventphoto {
+    width: 42%;
+    min-width: 1px;
+    min-height: 1px;
+    float: left;
+    margin-left: 4%;
+}
+#eventphoto img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 3px solid #005A32;
+}
+#archive {
+    width: 100%;
+    min-width: 1px;
+    min-height: 1px;
+    float: left;
+    margin-top: 40px;
+}
+#archive h2 {
+    margin-top: 30px;
+    margin-bottom: 12px;
+    font-size: 22px;
+    color: #005A32;
+    border-bottom: 2px solid #FFCC00;
+    padding-bottom: 6px;
+}
+#archive ul {
+    margin-top: 0px;
+    margin-bottom: 16px;
+    padding-left: 20px;
+}
+#archive ul li {
+    font-size: 16px;
+    color: #333333;
+    margin-bottom: 6px;
+}
+#archive p {
+    font-size: 16px;
+    color: #333333;
+    margin-top: 0px;
+    margin-bottom: 16px;
+}
+#obsah-fotoalbum {
+    width: 90%;
+    max-width: 1000px; 
+    margin: 50px auto; 
+    clear: both; 
+}
+.nadpis-stranky {
+    text-align: center;
+    color: #005A32;
+    font-size: 36px;
+    margin-bottom: 40px;
+    padding-bottom: 12px;
+    border-bottom: 4px solid #FFCC00; 
+    display: inline-block;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.album-karta {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    margin-bottom: 25px;
+    overflow: hidden;
+    border: 1px solid #eaeaea;
+}
+.album-hlavicka {
+    display: flex; 
+    padding: 24px;
+    cursor: pointer; 
+    list-style: none; 
+    transition: background-color 0.2s;
+}
+.album-hlavicka::-webkit-details-marker {
+    display: none;
+}
+
+.album-hlavicka:hover {
+    background-color: #f9fbf9; 
+}
+.album-nahled img {
+    margin-right: 30px;
+    width: 220px;
+    height: 150px;
+    object-fit: cover; 
+    border-radius: 8px;
+    display: block;
+    background-color: #e0e0e0;
+}
+.album-info h2 {
+    color: #005A32;
+    margin: 0 0 10px 0;
+    font-size: 28px;
+}
+.album-info p {
+    color: #444444;
+    margin: 0 0 16px 0;
+    line-height: 1.5;
+    font-size: 20px;
+}
+.album-tlacitko {
+    display: inline-block;
+    background-color: #FFCC00;
+    color: #003d22;
+    font-weight: 700;
+    font-size: 13px;
+    padding: 8px 16px;
+    border-radius: 6px;
+}
+.album-galerie {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); /* Fotky se samy poskládají do mřížky vedle sebe */
+    gap: 15px;
+    padding: 24px;
+    background-color: #f4f7f5; 
+    border-top: 2px solid #FFCC00;
+}
+.album-galerie img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+    background-color: #dcdcdc;
+    transition: transform 0.2s;
+}
+.album-galerie img:hover {
+    transform: scale(1.03); 
+}
+#predseda {
+    width: 84%;
+    min-width: 1px;
+    min-height: 1px;
+    float: left;
+    margin-top: 60px;
+    margin-left: 8%;
+    margin-bottom: 80px;
+}
+#predseda h1 {
+    margin-top: 0px;
+    margin-bottom: 30px;
+    font-size: 32px;
+    color: #005A32;
+    border-bottom: 3px solid #FFCC00;
+    padding-bottom: 10px;
+}
+#predseda-text {
+    width: 100%;
+    min-width: 1px;
+    min-height: 1px;
+    float: left;
+}
+#predseda-text p {
+    font-size: 17px;
+    color: #333333;
+    margin-top: 0px;
+    margin-bottom: 16px;
+    line-height: 1.6;
+}
+#predseda-foto {
+    width: 30%;
+    min-width: 220px;
+    max-width: 340px;
+    float: right;
+    margin-left: 30px;
+    margin-bottom: 20px;
+}
+#predseda-foto img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 3px solid #005A32;
+}
+#predseda-text #predseda-podpis {
+    font-weight: 700;
+    color: #005A32;
+    margin-top: 30px; 
+    padding-top: 15px;
+    border-top: 2px solid #FFCC00;
+}
+#novinky {
+    width: 84%;
+    min-width: 1px;
+    min-height: 1px;
+    float: left;
+    margin-top: 60px;
+    margin-left: 8%;
+    margin-bottom: 80px;
+}
+#novinky h1 {
+    margin-top: 0px;
+    margin-bottom: 30px;
+    font-size: 32px;
+    color: #005A32;
+    border-bottom: 3px solid #FFCC00;
+    padding-bottom: 10px;
+}
+.novinka-karta {
+    width: 100%;
+    float: left;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    margin-bottom: 25px;
+    overflow: hidden;
+    border: 1px solid #eaeaea;
+}
+.novinka-hlavicka {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 24px;
+    cursor: pointer;
+    list-style: none;
+    transition: background-color 0.2s;
+}
+.novinka-hlavicka::-webkit-details-marker {
+    display: none;
+}
+.novinka-hlavicka:hover {
+    background-color: #f9fbf9;
+}
+.novinka-nahled img {
+    width: 220px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+    background-color: #e0e0e0;
+}
+.novinka-info h2 {
+    color: #005A32;
+    margin: 0px 0px 8px 0px;
+    font-size: 24px;
+}
+.novinka-info p {
+    color: #333333;
+    margin: 0px 0px 14px 0px;
+    line-height: 1.5;
+    font-size: 16px;
+}
+.novinka-info .novinka-datum {
+    color: #666666;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+.novinka-tlacitko {
+    display: inline-block;
+    background-color: #FFCC00;
+    color: #003d22;
+    font-family: "Inter", sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    padding: 8px 16px;
+    border-radius: 6px;
+}
+.novinka-obsah {
+    padding: 24px;
+    background-color: #f4f7f5;
+    border-top: 2px solid #FFCC00;
+}
+.novinka-obsah p {
+    font-size: 20px;
+    color: #333333;
+    line-height: 1.6;
+    margin-top: 0px;
+    margin-bottom: 14px;
+}
+/* --- PODSTRÁNKA SEZNAM SPOLKŮ --- */
+#spolky {
+    width: 84%;
+    min-width: 1px;
+    min-height: 1px;
+    float: left;
+    margin-top: 60px;
+    margin-left: 8%;
+    margin-bottom: 80px;
+}
+#spolky h1 {
+    margin-top: 0px;
+    margin-bottom: 30px;
+    font-size: 32px;
+    color: #005A32;
+    border-bottom: 3px solid #FFCC00;
+    padding-bottom: 10px;
+}
+#spolky-seznam {
+    width: 100%;
+    min-width: 1px;
+    min-height: 1px;
+    float: left;
+}
+#spolky-vlevo {
+    width: 48%;
+    min-width: 1px;
+    min-height: 1px;
+    float: left;
+}
+#spolky-vpravo {
+    width: 48%;
+    min-width: 1px;
+    min-height: 1px;
+    float: left;
+    margin-left: 4%;
+}
+#spolky-seznam ul {
+    list-style-type: none;
+    padding: 0px;
+    margin: 0px;
+}
+#spolky-seznam ul li {
+    background-color: #F4F7F5;
+    border-left: 4px solid #005A32;
+    margin-bottom: 16px;
+    padding: 16px 20px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+#spolky-seznam ul li:hover {
+    border-left: 4px solid #FFCC00;
+    background-color: #eaf0ec;
+}
+#spolky-seznam ul li h3 {
+    margin: 0px 0px 8px 0px;
+    font-size: 18px;
+    color: #005A32;
+}
+#spolky-seznam ul li p {
+    margin: 0px 0px 4px 0px;
+    font-size: 15px;
+    color: #333333;
+    line-height: 1.5;
+}
+#spolky-seznam ul li p.spolek-kontakt {
+    margin-top: 8px;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+#spolky-seznam ul li a {
+    color: #005A32;
+    font-weight: 600;
+    text-decoration: underline;
+    transition: 0.3s;
+}
+#spolky-seznam ul li a:hover {
+    color: #003d22;
+}
+#spolky-barbora {
+    width: 100%;
+    min-width: 1px;
+    min-height: 1px;
+    float: left;
+    clear: both;
+    text-align: center;
+    margin-top: 40px;
+}
+#spolky-barbora img {
+    max-width: 320px;
+    width: 100%;
+    height: auto;
+    display: inline-block;
+    border: 3px solid #005A32;
+    border-radius: 6px;
+}
+#spolky-barbora p {
+    margin-top: 10px;
+    margin-bottom: 0px;
+    font-family: "Lora", serif;
+    font-size: 17px;
+    font-weight: 600;
+    color: #005A32;
+}
+#kontakty {
+    width: 84%;
+    min-width: 1px;
+    min-height: 1px;
+    float: left;
+    margin-top: 60px;
+    margin-left: 8%;
+    margin-bottom: 80px;
+}
+#kontakty h1 {
+    margin-top: 0px;
+    margin-bottom: 30px;
+    font-size: 32px;
+    color: #005A32;
+    border-bottom: 3px solid #FFCC00;
+    padding-bottom: 10px;
+}
+#kontakty-box {
+    width: 100%;
+    max-width: 600px;
+    min-width: 1px;
+    min-height: 1px;
+    text-align: center;
+    box-sizing: border-box;
+    background-color: #F4F7F5;
+    border-left: 5px solid #005A32;
+    border-radius: 6px;
+    padding: 28px 32px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+#kontakty-box h2 {
+    margin-top: 0px;
+    margin-bottom: 16px;
+    font-size: 24px;
+    color: #005A32;
+}
+#kontakty-box p {
+    font-size: 17px;
+    color: #333333;
+    margin-top: 0px;
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+#kontakty-box p:last-child {
+    margin-bottom: 0px;
+}
+#kontakty-box a {
+    color: #005A32;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 2px solid #FFCC00;
+    transition: 0.3s;
+}
+#kontakty-box a:hover {
+    color: #003d22;
+    border-bottom: 2px solid #005A32;
+}
+/* --- PODSTRÁNKA SENIOR INFO --- */
+#senior-info {
+    width: 84%;
+    min-width: 1px;
+    min-height: 1px;
+    float: left;
+    margin-top: 60px;
+    margin-left: 8%;
+    margin-bottom: 80px;
+}
+#senior-info h1 {
+    margin-top: 0px;
+    margin-bottom: 30px;
+    font-size: 32px;
+    color: #005A32;
+    border-bottom: 3px solid #FFCC00;
+    padding-bottom: 10px;
+}
+.senior-karta {
+    width: 100%;
+    float: left;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    margin-bottom: 25px;
+    overflow: hidden;
+    border: 1px solid #eaeaea;
+}
+.senior-hlavicka {
+    display: block;
+    padding: 24px;
+    cursor: pointer;
+    list-style: none;
+    transition: background-color 0.2s;
+}
+.senior-hlavicka::-webkit-details-marker {
+    display: none;
+}
+.senior-hlavicka:hover {
+    background-color: #f9fbf9;
+}
+.senior-text-hlavicka h2 {
+    color: #005A32;
+    margin: 0px 0px 8px 0px;
+    font-size: 24px;
+}
+.senior-text-hlavicka .senior-datum {
+    color: #666666;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0px 0px 14px 0px;
+}
+.senior-tlacitko {
+    display: inline-block;
+    background-color: #FFCC00;
+    color: #003d22;
+    font-family: "Inter", sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    padding: 8px 16px;
+    border-radius: 6px;
+}
+.senior-obsah {
+    padding: 24px;
+    background-color: #f4f7f5;
+    border-top: 2px solid #FFCC00;
+}
+.senior-obsah p {
+    font-size: 16px;
+    color: #333333;
+    line-height: 1.6;
+    margin-top: 0px;
+    margin-bottom: 14px;
+}
+.senior-obsah p:last-child {
+    margin-bottom: 0px;
+}
+.senior-odkaz {
+    color: #005A32;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 2px solid #FFCC00;
+    transition: 0.3s;
+}
+.senior-odkaz:hover {
+    color: #003d22;
+    border-bottom: 2px solid #005A32;
+}
+
