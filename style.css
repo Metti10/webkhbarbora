@@ -970,4 +970,61 @@ h1, h2, h3 {
         margin-bottom: 0;
     }
 }
+.lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.9);
+    z-index: 2000;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.lightbox.aktivni {
+    display: flex;
+}
+#lightbox-obrazek {
+    max-width: 90vw;
+    max-height: 85vh;
+    border: 3px solid #FFCC00;
+    border-radius: 6px;
+    object-fit: contain;
+}
+.lightbox-zavrit,
+.lightbox-sipka {
+    position: fixed;
+    background: rgba(0, 90, 50, 0.85);
+    color: #ffffff;
+    border: 2px solid #FFCC00;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 28px;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.2s, color 0.2s;
+}
+.lightbox-zavrit:hover,
+.lightbox-sipka:hover {
+    background-color: #FFCC00;
+    color: #003d22;
+}
+.lightbox-zavrit {
+    top: 20px;
+    right: 20px;
+    font-size: 32px;
+}
+.lightbox-predchozi {
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.lightbox-dalsi {
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
 

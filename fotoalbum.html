@@ -9,7 +9,6 @@
     <meta property="og:description" content="Fotografie z akcí, setkání a slavností Kroužku krojovaných horníků Barbora Karviná.">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://metti10.github.io/webkhbarbora/img/logo.png">
-
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -226,6 +225,64 @@
                 </p>
             </div>
         </div>
-    </div>
+        </div>
+            <div id="lightbox" class="lightbox" aria-hidden="true">
+            <button class="lightbox-zavrit" aria-label="Zavřít">&times;</button>
+            <button class="lightbox-sipka lightbox-predchozi" aria-label="Předchozí">&#10094;</button>
+            <img id="lightbox-obrazek" src="" alt="">
+            <button class="lightbox-sipka lightbox-dalsi" aria-label="Další">&#10095;</button>
+        </div>
+        <script>
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightbox-obrazek');
+            const btnZavrit = document.querySelector('.lightbox-zavrit');
+            const btnPredchozi = document.querySelector('.lightbox-predchozi');
+            const btnDalsi = document.querySelector('.lightbox-dalsi');
+
+            let aktualniOdkazy = [];
+            let aktualniIndex = 0;
+
+            document.querySelectorAll('.album-galerie').forEach(galerie => {
+                const odkazy = Array.from(galerie.querySelectorAll('a'));
+                odkazy.forEach((odkaz, index) => {
+                    odkaz.addEventListener('click', (e) => {
+                        e.preventDefault();
+                        aktualniOdkazy = odkazy;
+                        aktualniIndex = index;
+                        zobrazFotku();
+                    });
+                });
+            });
+            function zobrazFotku() {
+                const odkaz = aktualniOdkazy[aktualniIndex];
+                const img = odkaz.querySelector('img');
+                lightboxImg.src = odkaz.getAttribute('href');
+                lightboxImg.alt = img ? img.alt : '';
+                lightbox.classList.add('aktivni');
+                lightbox.setAttribute('aria-hidden', 'false');
+            }
+            function zavritLightbox() {
+                lightbox.classList.remove('aktivni');
+                lightbox.setAttribute('aria-hidden', 'true');
+                lightboxImg.src = '';
+            }
+            function zmenitFotku(krok) {
+                aktualniIndex = (aktualniIndex + krok + aktualniOdkazy.length) % aktualniOdkazy.length;
+                zobrazFotku();
+            }
+            btnZavrit.addEventListener('click', zavritLightbox);
+            btnPredchozi.addEventListener('click', () => zmenitFotku(-1));
+            btnDalsi.addEventListener('click', () => zmenitFotku(1));
+
+            lightbox.addEventListener('click', (e) => {
+                if (e.target === lightbox) zavritLightbox();
+            });
+            document.addEventListener('keydown', (e) => {
+                if (!lightbox.classList.contains('aktivni')) return;
+                if (e.key === 'Escape') zavritLightbox();
+                if (e.key === 'ArrowLeft') zmenitFotku(-1);
+                if (e.key === 'ArrowRight') zmenitFotku(1);
+            });
+        </script>
 </body>
 </html>
