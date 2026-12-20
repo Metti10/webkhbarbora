@@ -49,6 +49,10 @@ h1, h2, h3 {
     animation-timeline: scroll();
     animation-range: 0px 100px;
 }
+#logo img:hover {
+    transform: scale(1.3);
+    transition: 0.5s;
+}
 #menu {
     min-width: 1px;
     min-height: 1px;
